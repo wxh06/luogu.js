@@ -32,7 +32,7 @@
   "license": "MIT",
   "dependencies": {
     "@lgjs/request": "workspace:^",
-    "undici": "^7.16.0",
+    "undici": "^7.18.2",
     "universal-user-agent": "^7.0.3"
   },
   "devDependencies": {
